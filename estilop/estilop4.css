@@ -1,0 +1,79 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+body
+{
+    margin: 0;
+}
+.container
+{ 
+    margin-left: 20%;
+    font-size:large;  
+    border-radius: 10px; 
+}
+#titulo
+{
+    padding: 10px;
+    text-align: center;
+    background: linear-gradient(to right, #4A6FA5, #122C34);
+    font-size: 170%;
+    color:#EDF2F4;
+    font-family: "Bebas Neue";
+    border-radius: 10px;
+}
+nav
+{
+ float: center;  
+}
+
+nav ul.navegacion
+{
+    list-style-type: none;
+}
+
+nav ul.navegacion li
+{
+    display: inline;
+    margin: 20px;
+    float: center;
+    color: #EDF2F4;
+}
+#footer
+{
+    padding: 10px;
+    background: linear-gradient(to right, #4A6FA5, #122C34);
+    margin-bottom: 0px;
+    font-size: 110%;
+    color: #EDF2F4;
+    text-align: center;
+    border-radius: 10px;
+}
+
+#tit
+{
+    float:left;   
+    font-family: "Bebas Neue"; 
+    margin-left: 3%;
+    border-radius: 10px; 
+}
+.seccion img{
+    width: 30%;
+    height: 50%; 
+    margin-top: 3%;
+    border-radius: 10px;
+}
+#contenedor
+{
+    font-family: "Bebas Neue";  
+    margin-left: 5%;
+    font-size:large;
+    border-radius: 10px;
+}
+.class
+{
+    font-size: medium;
+}
+.seccion
+{
+    font-family: "Bebas Neue"; 
+    margin-left: 3%;
+    border-radius: 10px; 
+}
